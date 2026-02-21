@@ -1,0 +1,15 @@
+anomaly_detection_ALFA_D1_KANAD_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9662, Precision : 0.6709, Recall : 0.7949, F-score : 0.7276 
+
+anomaly_detection_ALFA_D2_KANAD_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9643, Precision : 0.6589, Recall : 0.7505, F-score : 0.7017 
+
+anomaly_detection_ALFA_D3_KANAD_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9662, Precision : 0.6699, Recall : 0.7809, F-score : 0.7211 
+
+anomaly_detection_ALFA_D4_KANAD_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9663, Precision : 0.6750, Recall : 0.7831, F-score : 0.7250 
+
+anomaly_detection_ALFA_D5_KANAD_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9624, Precision : 0.6340, Recall : 0.7879, F-score : 0.7026 
+

@@ -1,0 +1,15 @@
+anomaly_detection_ALFA_D1_Reformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9648, Precision : 0.6660, Recall : 0.7605, F-score : 0.7101 
+
+anomaly_detection_ALFA_D2_Reformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9676, Precision : 0.6944, Recall : 0.7523, F-score : 0.7222 
+
+anomaly_detection_ALFA_D3_Reformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9675, Precision : 0.6884, Recall : 0.7668, F-score : 0.7255 
+
+anomaly_detection_ALFA_D4_Reformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9678, Precision : 0.6916, Recall : 0.7795, F-score : 0.7329 
+
+anomaly_detection_ALFA_D5_Reformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9637, Precision : 0.6592, Recall : 0.7386, F-score : 0.6966 
+

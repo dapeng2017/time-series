@@ -196,7 +196,7 @@ class Exp_Anomaly_Detection(Exp_Basic):
             accuracy, precision,
             recall, f_score))
 
-        f = open("result_anomaly_detection.txt", 'a')
+        f = open("result_anomaly_detection_{}.txt".format(self.args.model), 'a')
         f.write(setting + "  \n")
         f.write("Accuracy : {:0.4f}, Precision : {:0.4f}, Recall : {:0.4f}, F-score : {:0.4f} ".format(
             accuracy, precision,

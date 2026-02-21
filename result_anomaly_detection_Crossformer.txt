@@ -1,0 +1,15 @@
+anomaly_detection_ALFA_D1_Crossformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9688, Precision : 0.6903, Recall : 0.8160, F-score : 0.7479 
+
+anomaly_detection_ALFA_D2_Crossformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9685, Precision : 0.6928, Recall : 0.7871, F-score : 0.7370 
+
+anomaly_detection_ALFA_D3_Crossformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9680, Precision : 0.6861, Recall : 0.7913, F-score : 0.7350 
+
+anomaly_detection_ALFA_D4_Crossformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9688, Precision : 0.6915, Recall : 0.8145, F-score : 0.7480 
+
+anomaly_detection_ALFA_D5_Crossformer_ALFA_ftM_sl96_ll48_pl96_dm16_nh8_el3_dl1_df16_expand2_dc4_fc1_ebtimeF_dtTrue_test_0  
+Accuracy : 0.9694, Precision : 0.6873, Recall : 0.8387, F-score : 0.7555 
+
